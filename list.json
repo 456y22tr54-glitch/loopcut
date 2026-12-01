@@ -1,0 +1,69 @@
+{
+  "app": "loopcut",
+  "version": 1,
+  "items": [
+    {
+      "id": "mwsqe23u8lii",
+      "name": "純陽剣（一部）　黄淑春老師",
+      "type": "yt",
+      "ref": "FSt2UzdhAKU",
+      "start": 5.9,
+      "end": 75.3,
+      "rate": 1
+    },
+    {
+      "id": "mwsqe23u592c",
+      "name": "純陽剣　赤黒のスタジオのイスラエルの武闘家",
+      "type": "yt",
+      "ref": "f7kTHUHUjd8",
+      "start": 30.3,
+      "end": 90.6,
+      "rate": 1
+    },
+    {
+      "id": "mwsqe23u4hwd",
+      "name": "純陽剣（一部）　地曳寛子会長",
+      "type": "yt",
+      "ref": "zTFgtTtiMlQ",
+      "start": 0,
+      "end": 31.1,
+      "rate": 1
+    },
+    {
+      "id": "mwsqe23uy57u",
+      "name": "純陽剣　台湾の公園での足の短いお父さん",
+      "type": "yt",
+      "ref": "aHtacQCPA64",
+      "start": 113.9,
+      "end": 127.6,
+      "rate": 1
+    },
+    {
+      "id": "mwsqe23u2xle",
+      "name": "純陽剣　（一部の指導） 李鴻儒",
+      "type": "yt",
+      "ref": "JKJYbKRnIv0",
+      "start": 256.9,
+      "end": 512.7,
+      "rate": 1
+    },
+    {
+      "id": "mwyxqmgpjf1x",
+      "name": "純陽剣　（一部の指導） 黄淑春老師　（ウォーリア３）",
+      "type": "yt",
+      "ref": "reO_r2zL6SM",
+      "start": 7,
+      "end": 72.3,
+      "rate": 1
+    },
+    {
+      "id": "mwsqe23uq17r",
+      "name": "純陽剣（一部）　台湾終南門派2021年春祭大典から",
+      "type": "yt",
+      "ref": "YhErfJPeAdQ",
+      "start": 271.8,
+      "end": 282.1,
+      "rate": 1
+    }
+  ]
+}
